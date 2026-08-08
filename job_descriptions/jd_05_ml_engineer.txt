@@ -1,0 +1,24 @@
+Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer with 3+ years of experience.
+
+Must Have:
+Python
+Machine Learning
+NLP
+Pandas
+NumPy
+3+ years experience
+
+Good to Have:
+Deep Learning
+LLM
+RAG
+LangChain
+
+Responsibilities:
+Develop machine learning models.
+Build NLP systems.
+Process datasets using Python.
+Develop AI applications.
+Deploy machine learning solutions.

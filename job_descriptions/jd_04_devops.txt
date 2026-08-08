@@ -1,0 +1,23 @@
+Senior DevOps Engineer
+
+We are looking for a DevOps Engineer with 5+ years of experience.
+
+Must Have:
+AWS
+Docker
+Kubernetes
+Jenkins
+Linux
+5+ years experience
+
+Good to Have:
+Python
+Terraform
+Git
+
+Responsibilities:
+Build CI/CD pipelines.
+Manage cloud infrastructure.
+Deploy applications using Kubernetes.
+Maintain Docker environments.
+Automate infrastructure operations.

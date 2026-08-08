@@ -1,0 +1,23 @@
+Senior QA Automation Engineer
+
+We are looking for a QA Automation Engineer with 5+ years of experience.
+
+Must Have:
+Java
+Selenium
+API Testing
+Python
+Pytest
+5+ years experience
+
+Good to Have:
+Playwright
+Jenkins
+Docker
+AWS
+
+Responsibilities:
+Develop automation frameworks.
+Create UI automation tests.
+Perform API testing.
+Maintain automated regression suites.

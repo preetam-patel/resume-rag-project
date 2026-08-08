@@ -1,0 +1,24 @@
+Senior Python AI Engineer
+
+We are looking for a Senior Python AI Engineer with 5+ years of software development experience.
+
+Must Have:
+Python
+Machine Learning
+NLP
+SQL
+REST APIs
+5+ years experience
+
+Good to Have:
+RAG
+LangChain
+Docker
+AWS
+
+Responsibilities:
+Build AI applications using Python.
+Develop machine learning pipelines.
+Build REST APIs.
+Work with NLP and LLM applications.
+Design scalable backend services.

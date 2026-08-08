@@ -1,0 +1,23 @@
+Senior Data Engineer
+
+We are looking for a Data Engineer with 4+ years of experience.
+
+Must Have:
+Python
+SQL
+Pandas
+AWS
+ETL
+4+ years experience
+
+Good to Have:
+Spark
+Docker
+Airflow
+
+Responsibilities:
+Build data pipelines.
+Develop ETL workflows.
+Process large datasets.
+Design data transformation pipelines.
+Work with cloud data infrastructure.

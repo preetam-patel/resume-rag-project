@@ -1,0 +1,9 @@
+chromadb
+sentence-transformers
+pymupdf
+scikit-learn
+numpy
+pandas
+jupyter
+ipykernel
+pytest
